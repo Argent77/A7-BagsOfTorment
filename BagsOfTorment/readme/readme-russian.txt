@@ -58,7 +58,7 @@ Writing, coding and testing: Argent77
 
 Polish translation: Cahir
 Korean translation: Teflon
-Russion translation: Salazar aka Saigon1983
+Russion translation: Salazar aka Saigon1983 and Vladimir Ognev
 French translation: mirandir
 Italian translation: Azy, Aedan and improbabile
 
